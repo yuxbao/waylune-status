@@ -1,0 +1,69 @@
+owner: yuxbao
+repo: waylune-status
+skipDeleteIssues: true
+assignees:
+  - yuxbao
+
+sites:
+  - name: Waylune Homepage
+    slug: homepage
+    url: https://waylune.top/
+    expectedStatusCodes: [200]
+    maxRedirects: 0
+    connectTimeout: 5
+    requestTimeout: 10
+  - name: Waylune Planner
+    slug: planner
+    url: https://waylune.top/planner?lang=zh
+    expectedStatusCodes: [200]
+    maxRedirects: 0
+    connectTimeout: 5
+    requestTimeout: 10
+  - name: Waylune Sign-in
+    slug: sign-in
+    url: https://waylune.top/auth
+    expectedStatusCodes: [200]
+    maxRedirects: 0
+    connectTimeout: 5
+    requestTimeout: 10
+  - name: Waylune Auth Service
+    slug: auth-service
+    url: https://waylune.top/api/auth/providers
+    expectedStatusCodes: [200]
+    maxRedirects: 0
+    connectTimeout: 5
+    requestTimeout: 10
+    __dangerous__body_down_if_regex_missing: '"available"\s*:\s*true\b'
+
+status-website:
+  cname: waylune-status.vercel.app
+  name: Waylune 服务状态
+  introTitle: Waylune 服务状态
+  introMessage: 每 5 分钟从站外检查首页、中文规划器、登录页面和认证服务。状态只覆盖这些探测点。
+  navbar:
+    - title: 服务状态
+      href: /
+    - title: Waylune
+      href: https://waylune.top
+
+i18n:
+  locale: zh-CN
+  activeIncidents: 进行中的故障
+  allSystemsOperational: 所有监控项运行正常
+  pastIncidents: 历史故障
+  liveStatus: 实时状态
+  overallUptime: "可用率 $UPTIME"
+  averageResponseTime: "平均响应 $TIME 毫秒"
+  overallUptimeTitle: 可用率
+  averageResponseTimeTitle: 平均响应
+  responseTimeMs: 响应时间（毫秒）
+  up: 正常
+  down: 不可用
+  degraded: 性能下降
+  loading: 加载中
+  duration24H: 24 小时
+  duration7D: 7 天
+  duration30D: 30 天
+  duration1Y: 1 年
+  durationAll: 全部
+  footer: '[监控源码]($REPO) · 由 [Upptime](https://upptime.js.org) 提供支持'
