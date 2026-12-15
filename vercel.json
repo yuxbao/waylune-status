@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/history/:slug", "destination": "/service-worker-index.html" },
+    { "source": "/incident/:id", "destination": "/service-worker-index.html" }
+  ]
+}
