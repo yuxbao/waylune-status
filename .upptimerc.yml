@@ -40,6 +40,7 @@ status-website:
   name: Waylune 服务状态
   introTitle: Waylune 服务状态
   introMessage: 每 5 分钟从站外检查首页、中文规划器、登录页面和认证服务。状态只覆盖这些探测点。
+  css: ".live-status article.link.graph { background-image: none; }"
   navbar:
     - title: 服务状态
       href: /
@@ -56,7 +57,9 @@ i18n:
   averageResponseTime: "平均响应 $TIME 毫秒"
   overallUptimeTitle: 可用率
   averageResponseTimeTitle: 平均响应
+  sevelDayResponseTime: 最近 7 天的响应时间
   responseTimeMs: 响应时间（毫秒）
+  ms: 毫秒
   up: 正常
   down: 不可用
   degraded: 性能下降
